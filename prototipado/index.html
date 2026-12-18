@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+
+<html class="surti-base" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SurtiEsquina - Inicio de sesion</title>
+<link href="img/LOGOsurtiesquina-_2_.ico" rel="icon" type="image/x-icon"/>
+<!-- Bootstrap-->
+<link href="css/bootstrap.min.css" rel="stylesheet"/>
+<link href="css/estilos.css" rel="stylesheet"/>
+</head>
+<body class="color_main">
+<main class="min-vh-100 d-flex align-items-stretch">
+<section class="hero min-vh-100 position-relative overflow-hidden">
+<div class="hero-circle"></div>
+<header class="hero-header d-flex justify-content-between align-items-center">
+<div class="d-flex align-items-center gap-2">
+<span class="brand-mark d-flex justify-content-center align-items-center">
+<svg aria-hidden="true" fill="none" height="17" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" viewbox="0 0 24 24" width="17" xmlns="http://www.w3.org/2000/svg">
+<path d="m15 11-1 9"></path>
+<path d="m19 11-4-7"></path>
+<path d="M2 11h20"></path>
+<path d="m3.5 11 1.6 7.4a2 2 0 0 0 2 1.6h9.8a2 2 0 0 0 2-1.6l1.7-7.4"></path>
+<path d="M4.5 15.5h15"></path>
+<path d="m5 11 4-7"></path>
+<path d="m9 11 1 9"></path>
+</svg>
+</span>
+<span class="brand-name">SurtiEsquina</span>
+</div>
+<div class="brand-status d-flex align-items-center gap-2">
+<span class="status-dot"></span>
+            Sistema activo
+        </div>
+</header>
+<!-- Contenido principal -->
+<main class="brand-copy">
+<p class="eyebrow">
+            TECNOLOGÍA PARA LO COTIDIANO
+        </p>
+<h1 class="hero-title">
+            Tu tienda,
+            <br/>
+<em>tu esquina,</em>
+<br/>
+            tu gente.
+        </h1>
+<p class="lead hero-description">
+            Organiza tu negocio con la misma
+            cercanía de siempre.
+        </p>
+</main>
+<!-- Ilustración de tienda -->
+<div class="store-illustration">
+<div class="awning d-flex justify-content-around">
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+<i></i>
+</div>
+<div class="store-body">
+<div class="store-sign">
+                SURTIESQUINA
+            </div>
+<div class="shelf d-flex justify-content-around">
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+</div>
+<div class="counter"></div>
+<div class="plant">✦</div>
+</div>
+</div>
+<!-- Pie de página -->
+<footer class="brand-footer d-flex justify-content-center align-items-center">
+<span>Para quienes hacen barrio</span>
+<strong>Cerca de ti, siempre.</strong>
+</footer>
+</section>
+<section class="form-panel min-vh-100 d-flex justify-content-center align-items-center p-4">
+<div class="card shadow p-4 bordes" style="max-width: 500px; width: 100%;">
+<div class="card-body">
+<div class="card-logo">
+<img alt="Logo SurtiEsquina" class="d-block mx-auto mb-3" data-nimg="1" display="async" height="116" src="img/LOGOsurtiesquina-_2_.ico" width="116"/>
+</div>
+<h6 class="text-center mb-4 color_titulo">Hola, que bueno verte</h6>
+<h2 class="h3 text-center fw-bold mb-4 color_titulo_surti">
+                    Bienvenido a
+                    <br/>
+                    SurtiEsquina
+                </h2>
+<p class="text-center mb-4 titulo_pequeño">Ingresa para administrar tu tienda</p>
+<form class="needs-validation" method="post" novalidate="">
+<div class="mb-3">
+<label class="form-label color_formulario" for="usuario">Usuario o correo electrónico</label>
+<div class="input-group input-group-lg has-validation">
+<span class="input-group-text">
+<svg aria-hidden="true" class="lucide lucide-mail" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg">
+<path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path>
+<rect height="16" rx="2" width="20" x="2" y="4"></rect>
+</svg>
+</span>
+<input class="form-control" id="usuario" name="usuario" placeholder="Ingresa tu usuario o correo" required="" type="text"/>
+<div class="invalid-feedback">Ingresa tu usuario o correo electrónico.</div>
+</div>
+</div>
+<div class="mb-3">
+<label class="form-label color_formulario" for="contraseña">Contraseña</label>
+<div class="input-group input-group-lg has-validation">
+<span class="input-group-text">
+<svg aria-hidden="true" class="lucide lucide-lock-keyhole" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg"><circle cx="12" cy="16" r="1"></circle><rect height="12" rx="2" width="18" x="3" y="10"></rect><path d="M7 10V7a5 5 0 0 1 10 0v3"></path></svg>
+</span>
+<input class="form-control" id="contraseña" name="contraseña" placeholder="Ingresa tu contraseña" required="" type="password"/>
+<button aria-label="Mostrar contraseña" class="icon-button" id="eye-icon" type="button">
+<svg aria-hidden="true" class="lucide lucide-eye" fill="none" height="18" id="eye-open" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg">
+<path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0"></path>
+<circle cx="12" cy="12" r="3"></circle>
+</svg>
+<svg aria-hidden="true" class="lucide lucide-eye-off d-none" fill="none" height="18" id="eye-closed" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg">
+<path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49"></path>
+<path d="M14.084 14.158a3 3 0 0 1-4.242-4.242"></path>
+<path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143"></path>
+<path d="m2 2 20 20"></path>
+</svg>
+</button>
+<div class="invalid-feedback">Ingresa tu contraseña.</div>
+</div>
+</div>
+<div class="d-flex justify-content-between align-items-center mb-4">
+<div>
+<input id="miCheckbox" name="interes" type="checkbox" value="si"/>
+<label class="link_color" for="miCheckbox">Recordarme</label>
+</div>
+<a aria-disabled="true" class="link_color" title="Módulo aún no disponible">¿Olvidaste tu contraseña?</a>
+</div>
+<a class="animacion_boton btn btn-primary btn-lg w-100 d-inline-flex align-items-center justify-content-center gap-2 boton_sesion" href="panel.html">
+                        Iniciar sesión
+                        <svg aria-hidden="true" class="lucide lucide-arrow-right" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18" xmlns="http://www.w3.org/2000/svg"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+</a>
+</form>
+<br/>
+<footer class="text-center bg-transparent footer">
+<p>
+<svg aria-hidden="true" class="lucide lucide-shield-check" fill="none" height="15" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="15" xmlns="http://www.w3.org/2000/svg">
+<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path>
+<path d="m9 12 2 2 4-4"></path>
+</svg>
+                        Tus datos se mantienen seguros y privados.</p>
+</footer>
+</div>
+</div>
+</section>
+</main>
+
+
+
+
+<script src="js/login.js"></script></body>
+</html>

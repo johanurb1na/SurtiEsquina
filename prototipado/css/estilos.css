@@ -1,0 +1,2475 @@
+/* Estilos compartidos; ámbitos por pantalla para conservar la cascada original. */
+
+/* surti-base */
+:where(html.surti-base) .color_titulo {
+    color: #6ED7B7;
+    font-family: var(--font-inter), sans-serif;
+    font-weight: 900;
+}
+:where(html.surti-base) .color_titulo_surti {
+    font-family: "Times New Roman", Times, Georgia, serif;
+    color: #18422e;
+}
+:where(html.surti-base) .titulo_pequeño {
+    color: #919191;
+}
+:where(html.surti-base) .color_formulario {
+    color: #1F6A4C;
+    font-weight: 900;
+    font-size: 12px;
+}
+:where(html.surti-base) .bordes {
+    border-radius: 50px;
+}
+:where(html.surti-base) .link_color {
+    color: #1F6A4C;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 12px;
+}
+:where(html.surti-base) .boton_sesion {
+    background-color: #18422e;
+    padding: 12px 24px;
+    border-radius: 16px;
+    box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.25);
+    border: 3px solid #18422e;
+}
+:where(html.surti-base) .animacion_boton {
+    transition: transform .2s ease;
+}
+:where(html.surti-base) .footer {
+    font-size: 10px;
+}
+:root:where(.surti-base) {
+    --brand-green: #11654F;
+    --brand-green-light: #297560;
+    --brand-mint: #5CC9A5;
+    --brand-white: #FFFDF8;
+    --brand-text-soft: #C8E9DC;
+}
+
+:where(html.surti-base) body {
+    background-color: #F5F1E8;
+}
+
+:where(html.surti-base) .hero {
+    background-color: var(--brand-green);
+    color: var(--brand-white);
+    padding: 5px 34px 24px;
+    isolation: isolate;
+    width: 50%;
+    flex: 0 0 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+:where(html.surti-base) .form-panel {
+    width: 50%;
+    flex: 0 0 60%;
+}
+
+:where(html.surti-base) .hero-circle {
+    position: absolute;
+    z-index: -1;
+    width: 470px;
+    height: 470px;
+    border: 1px solid rgba(92, 201, 165, .16);
+    border-radius: 50%;
+    top: 75px;
+    right: -230px;
+
+    box-shadow:
+        0 0 0 28px rgba(92, 201, 165, .07),
+        0 0 0 56px rgba(92, 201, 165, .05);
+}
+
+:where(html.surti-base) .hero-header {
+    position: relative;
+    z-index: 1;
+    height: 35px;
+    top: -120px;
+}
+
+:where(html.surti-base) .brand-mark {
+    width: 35px;
+    height: 35px;
+    border-radius: 11px;
+    background: var(--brand-mint);
+    color: var(--brand-green);
+}
+
+:where(html.surti-base) .brand-name {
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: -.5px;
+}
+
+:where(html.surti-base) .brand-status {
+    font-size: 11px;
+    color: var(--brand-text-soft);
+    font-weight: 700;
+}
+
+:where(html.surti-base) .status-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--brand-mint);
+    box-shadow: 0 0 0 4px rgba(92, 201, 165, .15);
+}
+
+:where(html.surti-base) .brand-copy {
+    position: relative;
+    z-index: 1;
+    margin-top: 63px;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 440px;
+    text-align: center;
+}
+
+:where(html.surti-base) .eyebrow {
+    color: var(--brand-mint);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 17px;
+}
+
+:where(html.surti-base) .hero-title {
+    font-family: "DM Serif Display", serif;
+    font-size: clamp(54px, 9vw, 76px);
+    line-height: .95;
+    letter-spacing: -2px;
+    margin: 0;
+}
+
+:where(html.surti-base) .hero-title em {
+    color: var(--brand-mint);
+    font-weight: 400;
+}
+
+:where(html.surti-base) .hero-description {
+    color: var(--brand-text-soft);
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    line-height: 1.55;
+    max-width: 330px;
+    margin: 27px auto 0;
+}
+
+:where(html.surti-base) .store-illustration {
+    position: relative;
+    max-width: 360px;
+    margin: 18px auto 0;
+}
+
+:where(html.surti-base) .awning {
+    height: 40px;
+    background: var(--brand-mint);
+    border-radius: 18px 18px 0 0;
+    overflow: hidden;
+}
+
+:where(html.surti-base) .awning i {
+    width: 72px;
+    height: 40px;
+    background: var(--brand-white);
+    border-radius: 0 0 18px 18px;
+}
+
+:where(html.surti-base) .store-body {
+    height: 100px;
+    background: var(--brand-green-light);
+    padding: 13px 30px;
+    position: relative;
+    border-bottom: 15px solid var(--brand-mint);
+}
+
+:where(html.surti-base) .store-sign {
+    width: 150px;
+    margin: 0 auto;
+    padding: 7px;
+    text-align: center;
+    background: var(--brand-white);
+    color: var(--brand-green);
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+:where(html.surti-base) .shelf {
+    height: 4px;
+    background: var(--brand-mint);
+    margin-top: 14px;
+}
+
+:where(html.surti-base) .shelf span {
+    display: none;
+}
+
+:where(html.surti-base) .counter {
+    display: none;
+}
+
+:where(html.surti-base) .plant {
+    position: absolute;
+    right: 25px;
+    bottom: 15px;
+    color: var(--brand-mint);
+    font-size: 25px;
+}
+
+:where(html.surti-base) .brand-footer {
+    position: relative;
+    z-index: 1;
+    margin-top: 3px;
+    gap: 12px;
+    font-size: 11px;
+    color: var(--brand-text-soft);
+    top: 50px;
+}
+
+:where(html.surti-base) .brand-footer strong {
+    color: var(--brand-white);
+    font-size: 12px;
+}
+
+@media (max-width: 991.98px) {
+    :where(html.surti-base) main {
+        flex-direction: column;
+    }
+
+    :where(html.surti-base) .hero, :where(html.surti-base) .form-panel {
+        width: 100%;
+        flex: 0 0 auto;
+    }
+}
+
+@media (max-width: 400px) {
+    :where(html.surti-base) .hero {
+        padding-left: 22px;
+        padding-right: 22px;
+    }
+
+    :where(html.surti-base) .hero-title {
+        font-size: 54px;
+    }
+
+    :where(html.surti-base) .brand-footer {
+        font-size: 9px;
+    }
+}
+:where(html.surti-base) .surtiesquina {
+    color: #11654F;
+    font-family: "Inter", sans-serif;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+:where(html.surti-base) .header-brand {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    min-height: 94px;
+    padding: 12px 32px 12px 100px;
+    background-color: #ffffff;
+}
+:where(html.surti-base) .admin {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-left: auto;
+    color: #668276;
+}
+:where(html.surti-base) .admin-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    line-height: 1.35;
+    white-space: nowrap;
+}
+:where(html.surti-base) .admin-info b {
+    color: #183d32;
+    font-size: 13px;
+    font-weight: 700;
+}
+:where(html.surti-base) .admin-info small {
+    color: #718b80;
+    font-size: 11px;
+}
+:where(html.surti-base) .diseño-admin {
+    border: 1px solid #d9e2dc;
+    width: 37px;
+    height: 37px;
+    color: #16654e;
+    background: #fffdf8;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    padding: 0;
+    cursor: pointer;
+    flex: 0 0 37px;
+}
+
+@media (max-width: 575.98px) {
+    :where(html.surti-base) .header-brand {
+        padding: 2px 8px;
+        gap: 16px;
+    }
+
+    :where(html.surti-base) .admin {
+        gap: 10px;
+    }
+
+    :where(html.surti-base) .surtiesquina {
+        font-size: 14px;
+    }
+}
+:where(html.surti-base) .content {
+    width: 80%;
+    max-width: 912px;
+    margin: 48px auto 0;
+}
+
+:where(html.surti-base) .panel {
+    color: #5CC9A5;
+    letter-spacing: .18em;
+    margin: 0 0 14px;
+    margin-top: 0px;
+    margin-right: 0px;
+    margin-bottom: 14px;
+    margin-left: 0px;
+    font-size: 10px;
+    font-weight: 800;
+}
+:where(html.surti-base) .panel2 {
+    color: #183d32;
+    font-family: var(--font-fraunces), serif;
+    letter-spacing: -.05em;
+    margin: 0;
+    margin-top: 0px;
+    margin-right: 0px;
+    margin-bottom: 0px;
+    margin-left: 0px;
+    font-size: clamp(38px, 6vw, 62px);
+}
+:where(html.surti-base) .panel3 {
+    color: #6b7f75;
+    margin: 12px 0 38px;
+    margin-top: 12px;
+    margin-right: 0px;
+    margin-bottom: 38px;
+    margin-left: 0px;
+    font-size: 16px;
+}
+:where(html.surti-base) .panel4 {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    width: 100%;
+    min-height: 112px;
+    color: #fffdf8;
+    background-color: #11654f;
+    border-radius: 16px;
+    padding: 22px 25px;
+    box-shadow: 0 5px #11654f2e;
+}
+
+:where(html.surti-base) .panel4 p {
+    margin: 4px 0 2px;
+    color: rgba(255, 253, 248, .85);
+    font-size: 13px;
+}
+
+:where(html.surti-base) .panel4-status {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    color: #5cc9a5;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+:where(html.surti-base) .status-indicator {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #5cc9a5;
+    box-shadow: 0 0 0 4px rgba(92, 201, 165, .18);
+}
+
+@media (max-width: 575.98px) {
+    :where(html.surti-base) .content {
+        width: calc(100% - 32px);
+        max-width: 100%;
+        margin-top: 32px;
+    }
+}
+:where(html.surti-base) .saludo-magaly {
+    font-size: 16px;
+    box-sizing: border-box;
+    border-color: var(--border);
+    border-top-color: rgb(217, 223, 212);
+    border-right-color: rgb(217, 223, 212);
+    border-bottom-color: rgb(217, 223, 212);
+    border-left-color: rgb(217, 223, 212);
+}
+:where(html.surti-base) .module-card {
+    min-height: 108px;
+    color: #183d32;
+    background: #fffdf8;
+    text-align: left;
+    text-decoration: none;
+    border: 1px solid rgba(23, 61, 49, .08);
+    border-radius: 14px;
+    align-items: center;
+    gap: 12px;
+    padding: 18px;
+    transition: transform .2s ease, box-shadow .2s ease;
+    display: flex;
+    box-shadow: 0 3px rgba(23, 61, 49, .12);
+}
+
+:where(html.surti-base) .module-card:hover {
+    color: #183d32;
+    text-decoration: none;
+    transform: translateY(-2px);
+    box-shadow: 0 5px rgba(23, 61, 49, .14);
+}
+
+:where(html.surti-base) .module-card > span:nth-child(2) {
+    flex: 1;
+}
+
+:where(html.surti-base) .module-card strong {
+    display: block;
+    margin-bottom: 4px;
+    color: #183d32;
+    font-size: 13px;
+}
+
+:where(html.surti-base) .module-card small {
+    display: block;
+    color: #718b80;
+    font-size: 10px;
+    line-height: 1.4;
+}
+
+:where(html.surti-base) .module-grid {
+    grid-template-columns: repeat(4, 1fr);
+    width: 100%;
+    gap: 14px 16px;
+    margin-top: 24px;
+    display: grid;
+}
+
+:where(html.surti-base) .module-arrow {
+    color: #5cc9a5;
+    margin-left: auto;
+    font-size: 20px;
+}
+
+:where(html.surti-base) .module-icon {
+    width: 43px;
+    height: 43px;
+    color: #11654f;
+    background: #e4f3ec;
+    border-radius: 12px;
+    flex: 0 0 43px;
+    place-items: center;
+    display: grid;
+}
+
+@media (max-width: 900px) {
+    :where(html.surti-base) .module-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 575.98px) {
+    :where(html.surti-base) .module-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* surti-productos */
+
+/* ===================================
+   VARIABLES
+=================================== */
+
+:root:where(.surti-productos) {
+  --verde-oscuro: #153F32;
+  --verde-principal: #0D624B;
+  --verde-menta: #4BCBA5;
+  --verde-claro: #E7F3ED;
+
+  --fondo: #F4F0E6;
+  --sidebar: #FCFAF5;
+  --blanco: #FFFFFF;
+  --imagen: #F2F5ED;
+
+  --texto: #173E32;
+  --texto-secundario: #74877F;
+  --borde: #E3E8DF;
+
+  --fuente: "DM Sans", sans-serif;
+  --fuente-titulo: "Cormorant Garamond", Georgia, serif;
+}
+
+/* ===================================
+   REINICIO
+=================================== */
+
+:where(html.surti-productos) * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html:where(.surti-productos) {
+  scroll-behavior: smooth;
+}
+
+:where(html.surti-productos) body {
+  font-family: var(--fuente);
+  background: var(--fondo);
+  color: var(--texto);
+  font-size: 13px;
+}
+
+:where(html.surti-productos) button, :where(html.surti-productos) input {
+  font-family: inherit;
+}
+
+:where(html.surti-productos) button {
+  cursor: pointer;
+}
+
+:where(html.surti-productos) a {
+  text-decoration: none;
+}
+
+/* ===================================
+   HEADER
+=================================== */
+
+:where(html.surti-productos) .navbar {
+  width: 100%;
+  height: 63px;
+  padding: 0 46px 0 68px;
+
+  background: #FFFFFF;
+  border-bottom: 1px solid #E8ECE6;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  position: relative;
+  z-index: 10;
+}
+
+:where(html.surti-productos) .navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 70px;
+  height: 100%;
+}
+
+:where(html.surti-productos) .brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  text-decoration: none;
+}
+
+:where(html.surti-productos) .brand-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 10px;
+  background: #0C634F;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+:where(html.surti-productos) .brand-icon svg {
+  width: 18px;
+  height: 18px;
+}
+
+:where(html.surti-productos) .brand-text {
+  display: flex;
+  flex-direction: column;
+}
+
+:where(html.surti-productos) .brand-name {
+  color: #173E32;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.2;
+  letter-spacing: -0.5px;
+}
+
+:where(html.surti-productos) .brand-role {
+  margin-top: 4px;
+  color: #778A80;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+/* Navegación */
+
+:where(html.surti-productos) .nav-links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  height: 100%;
+}
+
+:where(html.surti-productos) .nav-item {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  position: relative;
+
+  color: #73877E;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+
+  transition: color .2s;
+}
+
+:where(html.surti-productos) .nav-item:hover {
+  color: var(--verde-principal);
+}
+
+:where(html.surti-productos) .nav-item.active {
+  color: var(--verde-principal);
+}
+
+:where(html.surti-productos) .nav-item.active::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+
+  height: 3px;
+  background: #4BCBA5;
+}
+
+/* Cerrar sesión */
+
+:where(html.surti-productos) .btn-logout {
+  height: 38px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 0 14px;
+  border: 1px solid #D9E1D7;
+  border-radius: 10px;
+
+  background: #FCFBF7;
+  color: #0C624D;
+
+  font-size: 11px;
+  font-weight: 800;
+}
+
+:where(html.surti-productos) .btn-logout svg {
+  width: 15px;
+  height: 15px;
+}
+
+:where(html.surti-productos) .btn-logout:hover {
+  background: #E7F3ED;
+}
+
+/* ===================================
+   DISTRIBUCIÓN PRINCIPAL
+=================================== */
+
+:where(html.surti-productos) .app-layout {
+  display: grid;
+  grid-template-columns: 245px minmax(0, 1fr);
+  min-height: calc(100vh - 63px);
+}
+
+/* ===================================
+   SIDEBAR
+=================================== */
+
+:where(html.surti-productos) .sidebar {
+  background: var(--sidebar);
+  border-right: 1px solid #E2E6DC;
+
+  padding: 36px 22px;
+  min-width: 0;
+}
+
+:where(html.surti-productos) .sidebar-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  margin-bottom: 24px;
+}
+
+:where(html.surti-productos) .sidebar-heading h2 {
+  font-family: var(--fuente-titulo);
+  font-size: 21px;
+  font-weight: 600;
+  color: #173E32;
+  margin: 0;
+}
+
+:where(html.surti-productos) .sidebar-heading svg {
+  width: 17px;
+  height: 17px;
+  color: #214C3E;
+}
+
+/* Buscador */
+
+:where(html.surti-productos) .search-box {
+  height: 42px;
+  width: 100%;
+
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  padding: 0 12px;
+  background: #FCFBF7;
+
+  border: 1px solid #D6DFD4;
+  border-radius: 9px;
+}
+
+:where(html.surti-productos) .search-box svg {
+  width: 15px;
+  height: 15px;
+  color: #718C80;
+  flex-shrink: 0;
+}
+
+:where(html.surti-productos) .search-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+
+  font-size: 11px;
+  color: #173E32;
+}
+
+:where(html.surti-productos) .search-box input::placeholder {
+  color: #92A39A;
+}
+
+:where(html.surti-productos) .search-box:focus-within {
+  border-color: #4BCBA5;
+}
+
+/* Secciones de filtros */
+
+:where(html.surti-productos) .filter-section {
+  margin-top: 28px;
+}
+
+:where(html.surti-productos) .filter-section h3 {
+  font-family: var(--fuente);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+  color: #66857C;
+
+  margin-bottom: 10px;
+}
+
+:where(html.surti-productos) .filter-options {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+:where(html.surti-productos) .filter-item {
+  width: 100%;
+  min-height: 37px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 0 10px;
+  background: transparent;
+  border: none;
+  border-radius: 9px;
+
+  text-align: left;
+  color: #66867B;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+:where(html.surti-productos) .filter-item:hover {
+  background: #F0F5EF;
+}
+
+:where(html.surti-productos) .filter-item.selected {
+  background: #E7F4EE;
+  color: #00664D;
+  font-weight: 800;
+}
+
+:where(html.surti-productos) .filter-count {
+  min-width: 20px;
+  height: 20px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #EDF1E9;
+  color: #77978A;
+
+  border-radius: 50%;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+:where(html.surti-productos) .filter-item.selected .filter-count {
+  background: transparent;
+}
+
+:where(html.surti-productos) .stock-section {
+  margin-top: 30px;
+}
+
+/* ===================================
+   CONTENIDO PRINCIPAL
+=================================== */
+
+:where(html.surti-productos) .main-content {
+  min-width: 0;
+  padding: 46px 33px 70px 55px;
+  background: var(--fondo);
+}
+
+:where(html.surti-productos) .page-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+:where(html.surti-productos) .heading-text {
+  min-width: 0;
+}
+
+:where(html.surti-productos) .eyebrow {
+  display: block;
+  margin-bottom: 22px;
+
+  color: #4ACBA5;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+:where(html.surti-productos) .heading-text h1 {
+  font-family: var(--fuente-titulo);
+  color: #173E32;
+  font-size: 58px;
+  line-height: 1.08;
+  font-weight: 600;
+  letter-spacing: -2px;
+
+  margin: 0;
+}
+
+:where(html.surti-productos) .heading-text p {
+  margin-top: 17px;
+  margin-bottom: 0;
+  color: #748B80;
+  font-size: 13px;
+}
+
+/* Botón registrar */
+
+:where(html.surti-productos) .btn-add {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  min-width: 182px;
+  height: 47px;
+  padding: 0 16px;
+
+  background: #0B624B;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 11px;
+
+  box-shadow: 0 4px 0 #084C3C;
+  font-size: 12px;
+  font-weight: 800;
+
+  margin-bottom: -3px;
+  white-space: nowrap;
+}
+
+:where(html.surti-productos) .btn-add svg {
+  width: 17px;
+  height: 17px;
+}
+
+:where(html.surti-productos) .btn-add:hover {
+  background: #09543F;
+}
+
+/* ===================================
+   BARRA DEL CATÁLOGO
+=================================== */
+
+:where(html.surti-productos) .catalog-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+
+  margin-top: 33px;
+  margin-bottom: 18px;
+}
+
+:where(html.surti-productos) .product-counter {
+  color: #789087;
+  font-size: 12px;
+  margin: 0;
+}
+
+:where(html.surti-productos) .product-counter strong {
+  color: #0A624A;
+  font-weight: 800;
+}
+
+:where(html.surti-productos) .status-tabs {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+
+  padding: 4px;
+  background: #E7EDE5;
+  border-radius: 12px;
+}
+
+:where(html.surti-productos) .tab {
+  height: 27px;
+  padding: 0 13px;
+
+  border: none;
+  border-radius: 8px;
+  background: transparent;
+
+  color: #6B8C7E;
+  font-size: 10px;
+  font-weight: 800;
+}
+
+:where(html.surti-productos) .tab.active {
+  background: #FFFFFF;
+  color: #0B614A;
+  box-shadow: 0 2px 5px rgba(0,0,0,.05);
+}
+
+/* ===================================
+   GRID DE PRODUCTOS
+=================================== */
+
+:where(html.surti-productos) .products-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  align-items: start;
+}
+
+/* Tarjeta */
+
+:where(html.surti-productos) .product-card {
+  min-width: 0;
+  overflow: hidden;
+
+  background: #FFFEFA;
+  border: 1px solid #E4EAE1;
+  border-radius: 17px;
+
+  transition: transform .2s, box-shadow .2s;
+}
+
+:where(html.surti-productos) .product-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(21,63,50,.07);
+}
+
+/* Imagen */
+
+:where(html.surti-productos) .product-image {
+  height: 170px;
+  position: relative;
+
+  background: #F2F5ED;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+:where(html.surti-productos) .product-status {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+
+  padding: 6px 10px;
+  background: #DDF3E9;
+  color: #087554;
+
+  border-radius: 20px;
+  font-size: 9px;
+  font-weight: 800;
+}
+
+:where(html.surti-productos) .image-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+
+  color: #96B5A4;
+}
+
+:where(html.surti-productos) .image-placeholder svg {
+  width: 27px;
+  height: 27px;
+  stroke-width: 2;
+}
+
+:where(html.surti-productos) .image-placeholder span {
+  font-size: 10px;
+}
+
+/* Información */
+
+:where(html.surti-productos) .product-info {
+  padding: 17px 18px 20px;
+}
+
+:where(html.surti-productos) .product-category {
+  display: block;
+  margin-bottom: 7px;
+
+  color: #45C99D;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+:where(html.surti-productos) .product-info h2 {
+  font-family: var(--fuente-titulo);
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1.15;
+  color: #163F32;
+
+  margin: 0 0 22px;
+}
+
+:where(html.surti-productos) .product-details {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+
+  padding: 16px 0;
+  border-top: 1px solid #E8ECE5;
+  border-bottom: 1px solid #E8ECE5;
+}
+
+:where(html.surti-productos) .product-details > div {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+:where(html.surti-productos) .detail-label {
+  color: #899C91;
+  font-size: 10px;
+}
+
+:where(html.surti-productos) .product-details strong {
+  color: #173F32;
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* Acciones */
+
+:where(html.surti-productos) .product-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 17px;
+}
+
+:where(html.surti-productos) .btn-edit {
+  flex: 1;
+  height: 36px;
+
+  border: 1px solid #D7E7DC;
+  border-radius: 8px;
+
+  background: #EAF5ED;
+  color: #0A634C;
+
+  font-size: 11px;
+  font-weight: 800;
+}
+
+:where(html.surti-productos) .btn-edit:hover {
+  background: #D7EFE1;
+}
+
+:where(html.surti-productos) .btn-icon {
+  width: 36px;
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #DFE7DC;
+  border-radius: 8px;
+  background: #FFFFFF;
+  color: #56796B;
+}
+
+:where(html.surti-productos) .btn-icon svg {
+  width: 17px;
+  height: 17px;
+}
+
+:where(html.surti-productos) .empty-message {
+  text-align: center;
+  padding: 45px 15px;
+  color: #72887C;
+}
+
+:where(html.surti-productos) .empty-message[hidden], :where(html.surti-productos) .product-card[hidden] {
+  display: none !important;
+}
+
+/* ===================================
+   RESPONSIVE
+=================================== */
+
+@media (max-width: 1150px) {
+  :where(html.surti-productos) .navbar {
+    padding: 0 25px;
+  }
+
+  :where(html.surti-productos) .navbar-left {
+    gap: 35px;
+  }
+
+  :where(html.surti-productos) .main-content {
+    padding-left: 30px;
+    padding-right: 25px;
+  }
+
+  :where(html.surti-productos) .heading-text h1 {
+    font-size: 49px;
+  }
+
+  :where(html.surti-productos) .products-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 850px) {
+  :where(html.surti-productos) .navbar {
+    height: auto;
+    min-height: 63px;
+    padding: 12px 20px;
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  :where(html.surti-productos) .navbar-left {
+    flex-wrap: wrap;
+    gap: 15px;
+  }
+
+  :where(html.surti-productos) .nav-links {
+    gap: 17px;
+    flex-wrap: wrap;
+  }
+
+  :where(html.surti-productos) .nav-item {
+    min-height: 35px;
+  }
+
+  :where(html.surti-productos) .app-layout {
+    grid-template-columns: 200px minmax(0, 1fr);
+  }
+
+  :where(html.surti-productos) .sidebar {
+    padding: 25px 14px;
+  }
+
+  :where(html.surti-productos) .page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  :where(html.surti-productos) .heading-text h1 {
+    font-size: 45px;
+  }
+
+  :where(html.surti-productos) .btn-add {
+    margin-top: 15px;
+  }
+
+  :where(html.surti-productos) .products-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  :where(html.surti-productos) .app-layout {
+    display: block;
+  }
+
+  :where(html.surti-productos) .sidebar {
+    border-right: none;
+    border-bottom: 1px solid var(--borde);
+  }
+
+  :where(html.surti-productos) .main-content {
+    padding: 30px 18px;
+  }
+
+  :where(html.surti-productos) .heading-text h1 {
+    font-size: 43px;
+  }
+
+  :where(html.surti-productos) .catalog-toolbar {
+    flex-wrap: wrap;
+  }
+
+  :where(html.surti-productos) .products-grid {
+    grid-template-columns: 1fr;
+  }
+
+  :where(html.surti-productos) .brand-name {
+    font-size: 15px;
+  }
+}
+
+
+
+/* ===================================
+   MODAL REGISTRAR PRODUCTO
+=================================== */
+
+:where(html.surti-productos) .modal-producto {
+  background: #FCFAF5;
+  border: none;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.15);
+}
+
+/* Ancho del modal */
+
+:where(html.surti-productos) #modalRegistrarProducto .modal-dialog {
+  max-width: 760px;
+  width: calc(100% - 32px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Encabezado */
+
+:where(html.surti-productos) .modal-producto-header {
+  padding: 28px 32px 18px;
+  border-bottom: 1px solid #E4E9E0;
+  align-items: flex-start;
+}
+
+:where(html.surti-productos) .modal-producto-header .modal-title {
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: 38px;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -1px;
+  color: #173E32;
+  margin: 0;
+}
+
+:where(html.surti-productos) .modal-description {
+  color: #748B80;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 8px 0 0;
+  max-width: 520px;
+}
+
+:where(html.surti-productos) .modal-producto-header .btn-close {
+  margin: 3px 0 0 16px;
+  padding: 8px;
+  opacity: 0.6;
+  box-shadow: none;
+}
+
+/* Cuerpo */
+
+:where(html.surti-productos) .modal-producto .modal-body {
+  padding: 25px 32px 30px;
+}
+
+/* Etiquetas */
+
+:where(html.surti-productos) .modal-producto .form-label {
+  display: block;
+  color: #173E32;
+  font-family: "DM Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+/* Campos */
+
+:where(html.surti-productos) .modal-producto .form-control, :where(html.surti-productos) .modal-producto .form-select {
+  min-height: 46px;
+  padding: 10px 13px;
+
+  background-color: #FFFEFA;
+  color: #173E32;
+
+  border: 1px solid #D6DFD4;
+  border-radius: 9px;
+
+  font-family: "DM Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+
+  box-shadow: none;
+  transition: border-color 0.2s ease;
+}
+
+/* Placeholder */
+
+:where(html.surti-productos) .modal-producto .form-control::placeholder {
+  color: #8CA49A;
+  font-weight: 600;
+}
+
+/* Campos seleccionados */
+
+:where(html.surti-productos) .modal-producto .form-control:focus, :where(html.surti-productos) .modal-producto .form-select:focus {
+  background-color: #FFFEFA;
+  border-color: #4BCBA5;
+  box-shadow: 0 0 0 3px rgba(75, 203, 165, 0.13);
+  outline: none;
+}
+
+/* Select */
+
+:where(html.surti-productos) .modal-producto .form-select {
+  cursor: pointer;
+}
+
+/* Grupo de precios */
+
+:where(html.surti-productos) .modal-producto .input-group-text {
+  background: #EEF4ED;
+  color: #507768;
+  border: 1px solid #D6DFD4;
+  border-right: none;
+  border-radius: 9px 0 0 9px;
+  font-weight: 700;
+}
+
+:where(html.surti-productos) .modal-producto .input-group .form-control {
+  border-radius: 0 9px 9px 0;
+  min-width: 0;
+}
+
+/* Espaciado */
+
+:where(html.surti-productos) .modal-producto .row {
+  --bs-gutter-x: 20px;
+  --bs-gutter-y: 20px;
+}
+
+/* Pie */
+
+:where(html.surti-productos) .modal-producto-footer {
+  padding: 18px 32px 24px;
+  border-top: 1px solid #E4E9E0;
+  background: #FCFAF5;
+
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+/* Botón cancelar */
+
+:where(html.surti-productos) .btn-cancelar {
+  min-height: 43px;
+  padding: 0 22px;
+
+  background: #FFFFFF;
+  color: #58786B;
+  border: 1px solid #D6DFD4;
+  border-radius: 9px;
+
+  font-size: 12px;
+  font-weight: 800;
+}
+
+:where(html.surti-productos) .btn-cancelar:hover {
+  background: #F0F4EF;
+  border-color: #C8D8CE;
+  color: #173E32;
+}
+
+/* Botón guardar */
+
+:where(html.surti-productos) .btn-guardar {
+  min-height: 43px;
+  padding: 0 22px;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+
+  background: #0B624B;
+  color: #FFFFFF;
+  border: 1px solid #0B624B;
+  border-radius: 9px;
+
+  font-size: 12px;
+  font-weight: 800;
+}
+
+:where(html.surti-productos) .btn-guardar svg {
+  width: 16px;
+  height: 16px;
+}
+
+:where(html.surti-productos) .btn-guardar:hover {
+  background: #084C3C;
+  color: #FFFFFF;
+  border-color: #084C3C;
+}
+
+/* Fondo oscuro detrás del modal */
+
+:where(html.surti-productos) .modal-backdrop.show {
+  opacity: 0.5;
+}
+
+/* ===================================
+   RESPONSIVE
+=================================== */
+
+@media (max-width: 767px) {
+
+  :where(html.surti-productos) #modalRegistrarProducto .modal-dialog {
+    max-width: 540px;
+    width: calc(100% - 24px);
+  }
+
+  :where(html.surti-productos) .modal-producto-header {
+    padding: 22px 20px 16px;
+  }
+
+  :where(html.surti-productos) .modal-producto-header .modal-title {
+    font-size: 32px;
+  }
+
+  :where(html.surti-productos) .modal-producto .modal-body {
+    padding: 20px;
+  }
+
+  :where(html.surti-productos) .modal-producto-footer {
+    padding: 16px 20px;
+  }
+
+  :where(html.surti-productos) .modal-producto .row {
+    --bs-gutter-x: 14px;
+    --bs-gutter-y: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  :where(html.surti-productos) .modal-producto-header .modal-title {
+    font-size: 29px;
+  }
+
+  :where(html.surti-productos) .modal-description {
+    font-size: 12px;
+  }
+
+  :where(html.surti-productos) .modal-producto-footer {
+    flex-direction: column-reverse;
+  }
+
+  :where(html.surti-productos) .btn-cancelar, :where(html.surti-productos) .btn-guardar {
+    width: 100%;
+  }
+}
+
+
+/* =========================================
+   CORRECCIÓN DEL SCROLL DEL MODAL
+========================================= */
+
+/* Contenedor general del modal */
+:where(html.surti-productos) #modalRegistrarProducto {
+  overflow-y: auto;
+}
+
+/* Ventana centrada con altura limitada */
+:where(html.surti-productos) #modalRegistrarProducto .modal-dialog {
+  max-width: 760px;
+  width: calc(100% - 32px);
+  max-height: calc(100dvh - 32px);
+  margin: 16px auto;
+}
+
+/* Contenido del modal */
+:where(html.surti-productos) #modalRegistrarProducto .modal-content {
+  display: flex;
+  flex-direction: column;
+  max-height: calc(100dvh - 32px);
+  overflow: hidden;
+}
+
+/* El formulario ocupa el espacio disponible */
+:where(html.surti-productos) #modalRegistrarProducto form {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  flex: 1;
+}
+
+/* La parte de los campos tendrá scroll */
+:where(html.surti-productos) #modalRegistrarProducto .modal-body {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior: contain;
+}
+
+/* Encabezado siempre visible */
+:where(html.surti-productos) #modalRegistrarProducto .modal-header {
+  flex-shrink: 0;
+}
+
+/* Botones siempre visibles abajo */
+:where(html.surti-productos) #modalRegistrarProducto .modal-footer {
+  flex-shrink: 0;
+  background: #FCFAF5;
+  border-top: 1px solid #E4E9E0;
+}
+
+/* Ajustes para pantallas pequeñas */
+@media (max-width: 767px) {
+
+  :where(html.surti-productos) #modalRegistrarProducto .modal-dialog {
+    width: calc(100% - 20px);
+    max-height: calc(100dvh - 20px);
+    margin: 10px auto;
+  }
+
+  :where(html.surti-productos) #modalRegistrarProducto .modal-content {
+    max-height: calc(100dvh - 20px);
+  }
+
+}
+
+/* surti-proveedores */
+
+:root:where(.surti-proveedores) {
+    --verde-menta: #6ED7B7;
+    --verde-medio: #3FAF7A;
+    --verde-oscuro: #1F6A4C;
+    --verde-profundo: #153F32;
+    --blanco: #FFFFFF;
+    --crema: #F6F4EC;
+    --texto-secundario: #718D83;
+    --borde: #DCE3DA;
+}
+
+:where(html.surti-proveedores) * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:where(html.surti-proveedores) body {
+    background-color: var(--crema);
+    font-family: "Work Sans", sans-serif;
+    color: var(--verde-profundo);
+}
+
+:where(html.surti-proveedores) button, :where(html.surti-proveedores) input, :where(html.surti-proveedores) select {
+    font-family: "Work Sans", sans-serif;
+}
+
+:where(html.surti-proveedores) button {
+    cursor: pointer;
+}
+
+:where(html.surti-proveedores) .contenedor {
+    width: 100%;
+    max-width: 1380px;
+    margin: auto;
+    padding-left: 24px;
+    padding-right: 24px;
+}
+
+:where(html.surti-proveedores) .encabezado {
+    height: 80px;
+    background: #FFFEFA;
+    border-bottom: 1px solid #E8EBE5;
+}
+
+:where(html.surti-proveedores) .encabezado-contenido {
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+:where(html.surti-proveedores) .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+    color: var(--verde-oscuro);
+    font-family: "Rubik", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+:where(html.surti-proveedores) .logo:hover {
+    color: var(--verde-oscuro);
+}
+
+:where(html.surti-proveedores) .logo-icono {
+    width: 23px;
+    height: 23px;
+    stroke-width: 2.2;
+}
+
+:where(html.surti-proveedores) .volver-panel {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--verde-oscuro);
+    font-size: 14px;
+    font-weight: 700;
+}
+
+:where(html.surti-proveedores) .volver-panel:hover {
+    color: var(--verde-medio);
+}
+
+:where(html.surti-proveedores) .volver-panel svg {
+    width: 17px;
+    height: 17px;
+    stroke-width: 2;
+}
+
+:where(html.surti-proveedores) .contenido-principal {
+    padding-top: 52px;
+    padding-bottom: 80px;
+}
+
+:where(html.surti-proveedores) .seccion-titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+:where(html.surti-proveedores) .etiqueta {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    color: var(--verde-medio);
+    margin-bottom: 25px;
+}
+
+:where(html.surti-proveedores) .seccion-titulo h1 {
+    font-family: "Rubik", sans-serif;
+    font-weight: 700;
+    font-size: 56px;
+    letter-spacing: -2px;
+    color: var(--verde-profundo);
+    margin-bottom: 10px;
+}
+
+:where(html.surti-proveedores) .descripcion {
+    color: var(--texto-secundario);
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+:where(html.surti-proveedores) .btn-nuevo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: var(--verde-oscuro);
+    color: var(--blanco);
+    border: none;
+    border-radius: 12px;
+    padding: 16px 23px;
+    min-height: 52px;
+    font-weight: 700;
+    font-size: 14px;
+    box-shadow: 0 5px 0 #104C37;
+    transition: 0.2s ease;
+}
+
+:where(html.surti-proveedores) .btn-nuevo:hover {
+    background: #17563E;
+    transform: translateY(-2px);
+}
+
+:where(html.surti-proveedores) .btn-nuevo svg {
+    width: 19px;
+    height: 19px;
+    stroke-width: 2;
+}
+
+:where(html.surti-proveedores) .barra-herramientas {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+:where(html.surti-proveedores) .herramientas-izquierda {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+:where(html.surti-proveedores) .buscador {
+    width: 445px;
+    height: 49px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #FFFEFA;
+    border: 1px solid var(--borde);
+    border-radius: 12px;
+    padding: 0 16px;
+}
+
+:where(html.surti-proveedores) .icono-buscar {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    color: var(--texto-secundario);
+    stroke-width: 2;
+}
+
+:where(html.surti-proveedores) .buscador input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--verde-profundo);
+    font-size: 14px;
+}
+
+:where(html.surti-proveedores) .buscador input::placeholder {
+    color: #91A69F;
+}
+
+:where(html.surti-proveedores) .filtros {
+    display: flex;
+    gap: 6px;
+}
+
+:where(html.surti-proveedores) .btn-filtro {
+    border: 1px solid var(--borde);
+    background: #FFFEFA;
+    color: #668278;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.2s;
+}
+
+:where(html.surti-proveedores) .btn-filtro.activo {
+    background: var(--verde-oscuro);
+    color: var(--blanco);
+    border-color: var(--verde-oscuro);
+}
+
+:where(html.surti-proveedores) .btn-filtro:hover:not(.activo) {
+    background: #E8F4ED;
+}
+
+:where(html.surti-proveedores) .contador {
+    font-size: 12px;
+    color: var(--texto-secundario);
+}
+
+:where(html.surti-proveedores) .grid-proveedores {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+:where(html.surti-proveedores) .tarjeta-proveedor {
+    background: #FFFEFA;
+    border: 1px solid #E8EBE5;
+    border-radius: 18px;
+    padding: 23px;
+    min-height: 410px;
+    box-shadow: 0 4px 0 rgba(30, 65, 49, 0.06);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease;
+}
+
+:where(html.surti-proveedores) .tarjeta-proveedor:hover {
+    transform: translateY(-3px);
+}
+
+:where(html.surti-proveedores) .tarjeta-proveedor.inactivo {
+    opacity: 0.75;
+}
+
+:where(html.surti-proveedores) .tarjeta-superior {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+:where(html.surti-proveedores) .icono-tienda {
+    width: 49px;
+    height: 49px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #E3F3EA;
+    color: var(--verde-oscuro);
+    border-radius: 14px;
+}
+
+:where(html.surti-proveedores) .icono-tienda svg {
+    width: 23px;
+    height: 23px;
+    stroke-width: 2;
+}
+
+:where(html.surti-proveedores) .estado {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    border-radius: 30px;
+    padding: 7px 12px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+:where(html.surti-proveedores) .estado-activo {
+    color: var(--verde-oscuro);
+    background: #E2F4EB;
+}
+
+:where(html.surti-proveedores) .estado-inactivo {
+    color: #B77955;
+    background: #F8F0D9;
+}
+
+:where(html.surti-proveedores) .codigo-proveedor {
+    font-size: 10px;
+    font-weight: 700;
+    color: var(--verde-oscuro);
+}
+
+:where(html.surti-proveedores) .tarjeta-identidad h2 {
+    font-family: "Rubik", sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    letter-spacing: -0.6px;
+    margin-top: 10px;
+    margin-bottom: 8px;
+}
+
+:where(html.surti-proveedores) .tarjeta-identidad p {
+    font-size: 11px;
+    color: var(--texto-secundario);
+    margin-bottom: 0;
+}
+
+:where(html.surti-proveedores) .tarjeta-contacto {
+    border-top: 1px solid var(--borde);
+    border-bottom: 1px solid var(--borde);
+    padding: 15px 0;
+    margin-top: 20px;
+}
+
+:where(html.surti-proveedores) .tarjeta-contacto p {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    font-size: 11px;
+    color: #68877C;
+    line-height: 1.5;
+    margin-bottom: 10px;
+    overflow-wrap: anywhere;
+}
+
+:where(html.surti-proveedores) .tarjeta-contacto p:last-child {
+    margin-bottom: 0;
+}
+
+:where(html.surti-proveedores) .tarjeta-contacto p svg {
+    width: 15px;
+    height: 15px;
+    min-width: 15px;
+    color: var(--verde-oscuro);
+    stroke-width: 1.8;
+}
+
+:where(html.surti-proveedores) .tarjeta-contacto p span {
+    overflow-wrap: anywhere;
+    min-width: 0;
+}
+
+:where(html.surti-proveedores) .tarjeta-acciones {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    padding-top: 24px;
+}
+
+:where(html.surti-proveedores) .btn-editar, :where(html.surti-proveedores) .btn-estado {
+    background: transparent;
+    border: none;
+    color: var(--verde-oscuro);
+}
+
+:where(html.surti-proveedores) .btn-editar {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+:where(html.surti-proveedores) .btn-editar svg {
+    width: 17px;
+    height: 17px;
+    stroke-width: 1.8;
+}
+
+:where(html.surti-proveedores) .btn-estado {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+:where(html.surti-proveedores) .btn-editar:hover, :where(html.surti-proveedores) .btn-estado:hover {
+    color: var(--verde-medio);
+}
+
+:where(html.surti-proveedores) .modal-backdrop.show {
+    opacity: 0.55;
+    background-color: #31584A;
+}
+
+:where(html.surti-proveedores) .modal-proveedor {
+    background-color: #FFFEFA;
+    border: none;
+    border-radius: 22px;
+    padding: 28px;
+    box-shadow: 0 25px 70px rgba(0, 0, 0, 0.15);
+}
+
+:where(html.surti-proveedores) #modalProveedor .modal-dialog {
+    max-width: 800px;
+    width: calc(100% - 32px);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+:where(html.surti-proveedores) #modalProveedor .modal-content {
+    max-height: calc(100vh - 32px);
+    overflow-y: auto;
+}
+
+:where(html.surti-proveedores) #modalProveedor .modal-header {
+    position: relative;
+    display: block;
+    padding: 0 45px 0 0;
+    margin-bottom: 18px;
+    border: none;
+}
+
+:where(html.surti-proveedores) .modal-etiqueta {
+    color: var(--verde-medio);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+:where(html.surti-proveedores) .modal-titulo {
+    font-family: "Rubik", sans-serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: var(--verde-profundo);
+    margin-bottom: 14px;
+}
+
+:where(html.surti-proveedores) .modal-descripcion {
+    color: var(--texto-secundario);
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+:where(html.surti-proveedores) #modalProveedor .btn-cerrar-modal {
+    position: absolute;
+    top: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    margin: 0;
+    background: transparent;
+    border: none;
+    color: #79958B;
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 1;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+:where(html.surti-proveedores) #modalProveedor .btn-cerrar-modal:hover {
+    color: var(--verde-oscuro);
+}
+
+:where(html.surti-proveedores) .modal-proveedor .modal-body {
+    padding: 0;
+}
+
+:where(html.surti-proveedores) .modal-proveedor .form-label {
+    font-family: "Work Sans", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--verde-profundo);
+    margin-bottom: 10px;
+}
+
+:where(html.surti-proveedores) .modal-proveedor .form-control, :where(html.surti-proveedores) .modal-proveedor .form-select {
+    background-color: #FFFEFA;
+    border: 1px solid #D7E0D7;
+    border-radius: 12px;
+    min-height: 55px;
+    padding: 14px 15px;
+    font-family: "Work Sans", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--verde-profundo);
+    box-shadow: none;
+}
+
+:where(html.surti-proveedores) .modal-proveedor .form-control::placeholder {
+    color: #8DA59B;
+    font-weight: 500;
+}
+
+:where(html.surti-proveedores) .modal-proveedor .form-control:focus, :where(html.surti-proveedores) .modal-proveedor .form-select:focus {
+    border-color: var(--verde-medio);
+    box-shadow: 0 0 0 3px rgba(63, 175, 122, 0.12);
+}
+
+:where(html.surti-proveedores) .modal-proveedor .form-control[readonly] {
+    background-color: #F8F8F3;
+    opacity: 1;
+}
+
+:where(html.surti-proveedores) .btn-guardar-proveedor {
+    width: 100%;
+    min-height: 62px;
+    margin-top: 26px;
+    padding: 16px;
+    background: var(--verde-oscuro);
+    color: var(--blanco);
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 700;
+    box-shadow: 0 5px 0 #104C37;
+    transition: 0.2s ease;
+}
+
+:where(html.surti-proveedores) .btn-guardar-proveedor:hover {
+    background: #17563E;
+}
+
+:where(html.surti-proveedores) .sin-resultados {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 300px;
+    padding: 40px 20px;
+    background: #FFFEFA;
+    border: 1px solid #E8EBE5;
+    border-radius: 18px;
+    text-align: center;
+}
+
+:where(html.surti-proveedores) .sin-resultados-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    margin-bottom: 20px;
+    background: #E3F3EA;
+    color: var(--verde-oscuro);
+    border-radius: 18px;
+}
+
+:where(html.surti-proveedores) .sin-resultados-icono svg {
+    width: 30px;
+    height: 30px;
+    stroke-width: 1.8;
+}
+
+:where(html.surti-proveedores) .sin-resultados h3 {
+    font-family: "Rubik", sans-serif;
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--verde-profundo);
+    margin-bottom: 10px;
+}
+
+:where(html.surti-proveedores) .sin-resultados p {
+    font-family: "Work Sans", sans-serif;
+    font-size: 14px;
+    color: var(--texto-secundario);
+    margin-bottom: 0;
+}
+
+@media (max-width: 1100px) {
+    :where(html.surti-proveedores) .grid-proveedores {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    :where(html.surti-proveedores) .buscador {
+        width: 350px;
+    }
+}
+
+@media (max-width: 768px) {
+    :where(html.surti-proveedores) .seccion-titulo {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    :where(html.surti-proveedores) .seccion-titulo h1 {
+        font-size: 42px;
+    }
+
+    :where(html.surti-proveedores) .barra-herramientas, :where(html.surti-proveedores) .herramientas-izquierda {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    :where(html.surti-proveedores) .buscador {
+        width: 100%;
+    }
+
+    :where(html.surti-proveedores) .grid-proveedores {
+        grid-template-columns: 1fr;
+    }
+
+    :where(html.surti-proveedores) .contador {
+        text-align: right;
+    }
+
+    :where(html.surti-proveedores) .modal-proveedor {
+        padding: 20px;
+    }
+
+    :where(html.surti-proveedores) .modal-titulo {
+        font-size: 30px;
+    }
+
+    :where(html.surti-proveedores) .encabezado {
+        height: 72px;
+    }
+}
+
+@media (max-width: 480px) {
+    :where(html.surti-proveedores) .contenedor {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    :where(html.surti-proveedores) .contenido-principal {
+        padding-top: 32px;
+    }
+
+    :where(html.surti-proveedores) .seccion-titulo h1 {
+        font-size: 36px;
+    }
+
+    :where(html.surti-proveedores) .btn-nuevo {
+        width: 100%;
+    }
+
+    :where(html.surti-proveedores) .filtros {
+        flex-wrap: wrap;
+    }
+
+    :where(html.surti-proveedores) .tarjeta-proveedor {
+        padding: 18px;
+    }
+
+    :where(html.surti-proveedores) .logo {
+        font-size: 17px;
+    }
+
+    :where(html.surti-proveedores) .volver-panel {
+        font-size: 12px;
+    }
+}
+
+
+:where(html.surti-proveedores) .seccion-estadisticas {
+    margin-top: 45px;
+    padding: 30px;
+    background: #FFFEFA;
+    border: 1px solid #E8EBE5;
+    border-radius: 20px;
+    box-shadow: 0 4px 0 rgba(30, 65, 49, 0.06);
+}
+
+:where(html.surti-proveedores) .estadisticas-encabezado {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+:where(html.surti-proveedores) .etiqueta-estadisticas {
+    color: #3FAF7A;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+:where(html.surti-proveedores) .estadisticas-encabezado h2 {
+    font-family: "Rubik", sans-serif;
+    color: #153F32;
+    font-size: 27px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+:where(html.surti-proveedores) .estadisticas-encabezado p:last-child {
+    color: #718D83;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+:where(html.surti-proveedores) .estadisticas-icono {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    background: #E3F3EA;
+    border-radius: 13px;
+    color: #1F6A4C;
+}
+
+:where(html.surti-proveedores) .estadisticas-icono svg {
+    width: 23px;
+    height: 23px;
+}
+
+:where(html.surti-proveedores) .estadisticas-contenido {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: stretch;
+    gap: 24px;
+}
+
+:where(html.surti-proveedores) .estadisticas-resumen {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    align-content: start;
+}
+
+:where(html.surti-proveedores) .estadistica-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 125px;
+    padding: 22px;
+    background: #F6F4EC;
+    border: 1px solid #E8EBE5;
+    border-radius: 15px;
+}
+
+:where(html.surti-proveedores) .estadistica-card:last-child {
+    grid-column: 1 / -1;
+}
+
+:where(html.surti-proveedores) .estadistica-label {
+    font-family: "Work Sans", sans-serif;
+    color: #718D83;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+:where(html.surti-proveedores) .estadistica-valor {
+    font-family: "Rubik", sans-serif;
+    color: #153F32;
+    font-size: 38px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+:where(html.surti-proveedores) .estadistica-valor.activo {
+    color: #1F6A4C;
+}
+
+:where(html.surti-proveedores) .estadistica-valor.inactivo {
+    color: #B77955;
+}
+
+:where(html.surti-proveedores) .estadisticas-grafica {
+    min-width: 0;
+    padding: 22px;
+    background: #F6F4EC;
+    border: 1px solid #E8EBE5;
+    border-radius: 15px;
+    text-align: center;
+}
+
+:where(html.surti-proveedores) .estadisticas-grafica h3 {
+    font-family: "Rubik", sans-serif;
+    color: #153F32;
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+:where(html.surti-proveedores) .grafica-contenedor {
+    position: relative;
+    width: 100%;
+    max-width: 300px;
+    height: 260px;
+    margin: 0 auto;
+}
+
+:where(html.surti-proveedores) .grafica-contenedor canvas {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+@media (max-width: 850px) {
+    :where(html.surti-proveedores) .estadisticas-contenido {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    :where(html.surti-proveedores) .seccion-estadisticas {
+        padding: 20px;
+        margin-top: 30px;
+    }
+
+    :where(html.surti-proveedores) .estadisticas-encabezado h2 {
+        font-size: 22px;
+    }
+
+    :where(html.surti-proveedores) .estadisticas-resumen {
+        grid-template-columns: 1fr;
+    }
+
+    :where(html.surti-proveedores) .estadistica-card:last-child {
+        grid-column: auto;
+    }
+
+    :where(html.surti-proveedores) .estadistica-valor {
+        font-size: 32px;
+    }
+
+    :where(html.surti-proveedores) .grafica-contenedor {
+        height: 230px;
+    }
+}
+
+:where(html.surti-base) .module-card[aria-disabled="true"] { cursor: not-allowed; }
+
+/* Estadísticas del catálogo restaurado */
+:where(html.surti-productos) .estadisticas-productos { margin-top: 32px; padding: 24px; background: #fffefa; border: 1px solid #e2e8df; border-radius: 16px; }
+:where(html.surti-productos) .estadisticas-header h2 { font-family: "Cormorant Garamond", serif; color: #0B624B; font-weight: 700; }
+:where(html.surti-productos) .estadisticas-contenido { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: 24px; align-items: center; }
+:where(html.surti-productos) .grafica-contenedor { height: 280px; position: relative; min-width: 0; }
+:where(html.surti-productos) .resumen-categorias h3 { font-size: 1rem; font-weight: 700; }
+:where(html.surti-productos) .categoria-estadistica, :where(html.surti-productos) .total-catalogo { display:flex; justify-content:space-between; align-items:center; padding:12px 0; border-bottom:1px solid #e2e8df; }
+:where(html.surti-productos) .categoria-estadistica-info { display:flex; align-items:center; gap:10px; }
+:where(html.surti-productos) .categoria-color { width:12px; height:12px; border-radius:50%; flex-shrink:0; }
+:where(html.surti-productos) .product-status.inactivo { background:#fbe4df; color:#9b3427; }
+@media(max-width: 700px) { :where(html.surti-productos) .estadisticas-contenido { grid-template-columns:1fr; } }

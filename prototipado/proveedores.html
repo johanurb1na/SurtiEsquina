@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+
+<html class="surti-proveedores" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Proveedores | SurtiEsquina</title>
+<link href="css/bootstrap.min.css" rel="stylesheet"/>
+
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&amp;family=Work+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="css/estilos.css" rel="stylesheet"/>
+</head>
+<body>
+<header class="encabezado">
+<div class="contenedor encabezado-contenido">
+<a class="logo" href="panel.html">
+<i class="logo-icono" data-lucide="store"></i>
+<span>SurtiEsquina</span>
+</a>
+<a class="volver-panel" href="panel.html">
+<i data-lucide="arrow-left"></i>
+<span>Volver al panel</span>
+</a>
+</div>
+</header>
+<main class="contenedor contenido-principal">
+<section class="seccion-titulo">
+<div>
+<p class="etiqueta">
+                    ABASTECIMIENTO
+                </p>
+<h1>Proveedores</h1>
+<p class="descripcion">
+                    Administra aliados, contactos y datos de
+                    facturación de tu tienda.
+                </p>
+</div>
+<button class="btn-nuevo" id="btnNuevoProveedor" type="button">
+<i data-lucide="plus"></i>
+<span>Nuevo proveedor</span>
+</button>
+</section>
+<section class="barra-herramientas">
+<div class="herramientas-izquierda">
+<div class="buscador">
+<i class="icono-buscar" data-lucide="search"></i>
+<input aria-label="Buscar proveedores" autocomplete="off" id="buscarProveedor" placeholder="Buscar por nombre, ID, NIT o contacto" type="search"/>
+</div>
+<div aria-label="Filtrar proveedores" class="filtros" role="group">
+<button class="btn-filtro activo" data-filtro="todos" type="button">
+                        Todos
+                    </button>
+<button class="btn-filtro" data-filtro="activo" type="button">
+                        Activos
+                    </button>
+<button class="btn-filtro" data-filtro="inactivo" type="button">
+                        Inactivos
+                    </button>
+</div>
+</div>
+<span aria-live="polite" class="contador" id="contadorProveedores">
+                0 proveedores
+            </span>
+</section>
+<section aria-label="Listado de proveedores" class="grid-proveedores" id="contenedorProveedores"></section>
+<section class="seccion-estadisticas">
+<div class="estadisticas-encabezado">
+<div>
+<p class="etiqueta-estadisticas">
+                ANÁLISIS DE ABASTECIMIENTO
+            </p>
+<h2>Estadísticas de proveedores</h2>
+<p>
+                Visualiza la distribución de proveedores
+                según su estado actual.
+            </p>
+</div>
+<div class="estadisticas-icono">
+<i data-lucide="chart-pie"></i>
+</div>
+</div>
+<div class="estadisticas-contenido">
+<div class="estadisticas-resumen">
+<div class="estadistica-card">
+<span class="estadistica-label">
+                    Proveedores activos
+                </span>
+<strong class="estadistica-valor activo" id="totalActivos">
+                    0
+                </strong>
+</div>
+<div class="estadistica-card">
+<span class="estadistica-label">
+                    Proveedores inactivos
+                </span>
+<strong class="estadistica-valor inactivo" id="totalInactivos">
+                    0
+                </strong>
+</div>
+<div class="estadistica-card">
+<span class="estadistica-label">
+                    Total de proveedores
+                </span>
+<strong class="estadistica-valor" id="totalGeneral">
+                    0
+                </strong>
+</div>
+</div>
+<div class="estadisticas-grafica">
+<h3>Distribución por estado</h3>
+<div class="grafica-contenedor">
+<canvas aria-label="Gráfica de proveedores activos e inactivos" id="graficaProveedores" role="img"></canvas>
+</div>
+</div>
+</div>
+</section>
+</main>
+<div aria-hidden="true" aria-labelledby="tituloModalProveedor" class="modal fade" id="modalProveedor" tabindex="-1">
+<div class="modal-dialog modal-dialog-centered modal-lg">
+<div class="modal-content modal-proveedor">
+<div class="modal-header border-0">
+<div>
+<p class="modal-etiqueta">
+                            DIRECTORIO DE ABASTECIMIENTO
+                        </p>
+<h2 class="modal-titulo" id="tituloModalProveedor">
+                            Nuevo proveedor
+                        </h2>
+<p class="modal-descripcion">
+                            Conserva la información de contacto
+                            y facturación actualizada.
+                        </p>
+</div>
+<button aria-label="Cerrar formulario" class="btn-cerrar-modal" data-bs-dismiss="modal" type="button">
+                        ×
+                    </button>
+</div>
+<div class="modal-body">
+<form id="formProveedor">
+<div class="row g-3">
+<div class="col-md-6">
+<label class="form-label" for="idProveedor">
+                                    ID proveedor
+                                </label>
+<input class="form-control" id="idProveedor" name="idProveedor" readonly="" type="text"/>
+</div>
+<div class="col-md-6">
+<label class="form-label" for="nitProveedor">
+                                    NIT
+                                </label>
+<input class="form-control" id="nitProveedor" maxlength="30" name="nitProveedor" placeholder="900123456-7" required="" type="text"/>
+</div>
+<div class="col-12">
+<label class="form-label" for="nombreProveedor">
+                                    Razón social
+                                </label>
+<input class="form-control" id="nombreProveedor" maxlength="120" name="nombreProveedor" placeholder="Ej. Distribuciones La 14" required="" type="text"/>
+</div>
+<div class="col-md-6">
+<label class="form-label" for="telefonoProveedor">
+                                    Teléfono
+                                </label>
+<input class="form-control" id="telefonoProveedor" maxlength="30" name="telefonoProveedor" placeholder="300 456 7890" required="" type="tel"/>
+</div>
+<div class="col-md-6">
+<label class="form-label" for="contactoProveedor">
+                                    Persona de contacto
+                                </label>
+<input class="form-control" id="contactoProveedor" maxlength="100" name="contactoProveedor" placeholder="Nombre del contacto" required="" type="text"/>
+</div>
+<div class="col-12">
+<label class="form-label" for="correoProveedor">
+                                    Correo electrónico
+                                </label>
+<input class="form-control" id="correoProveedor" maxlength="150" name="correoProveedor" placeholder="pedidos@empresa.co" required="" type="email"/>
+</div>
+<div class="col-12">
+<label class="form-label" for="direccionProveedor">
+                                    Dirección
+                                </label>
+<input class="form-control" id="direccionProveedor" maxlength="180" name="direccionProveedor" placeholder="Calle 10 # 20-30" required="" type="text"/>
+</div>
+<div class="col-12">
+<label class="form-label" for="estadoProveedor">
+                                    Estado
+                                </label>
+<select class="form-select" id="estadoProveedor" name="estadoProveedor" required="">
+<option selected="" value="activo">
+                                        Activo
+                                    </option>
+<option value="inactivo">
+                                        Inactivo
+                                    </option>
+</select>
+</div>
+</div>
+<button class="btn-guardar-proveedor" id="btnGuardarProveedor" type="submit">
+                            Registrar proveedor
+                        </button>
+</form>
+</div>
+</div>
+</div>
+</div>
+
+
+
+
+
+<script src="js/lib/bootstrap.bundle.min.js"></script><script src="js/lib/sweetalert2.all.min.js"></script><script src="js/lib/chart.umd.min.js"></script><script src="https://unpkg.com/lucide@0.468.0/dist/umd/lucide.min.js"></script><script src="js/proveedores.js"></script></body>
+</html>
